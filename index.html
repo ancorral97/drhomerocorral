@@ -750,7 +750,7 @@
 
         .photo-wrapper {
             position: relative;
-            aspect-ratio: 4/5;
+            aspect-ratio: auto;
         }
 
         .photo-frame {
@@ -1113,7 +1113,8 @@
             .scan-rings { display: none; }
             .hero-stats { gap: 1.5rem; flex-wrap: wrap; }
             .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-            .photo-wrapper { aspect-ratio: 3/2; max-height: 320px; }
+            .photo-wrapper { aspect-ratio: auto; max-height: none; }
+            .about-photo { height: auto; object-fit: contain; object-position: center; background: var(--navy-light); }
             .svc-gallery.cols-2, .svc-gallery.cols-3 { grid-template-columns: 1fr 1fr; }
             .svc-header { flex-direction: column; }
             .loc-grid { grid-template-columns: 1fr; }
